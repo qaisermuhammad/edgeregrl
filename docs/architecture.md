@@ -72,7 +72,7 @@ The high-level policy operates on aggregated system state and determines strateg
 
 ```python
 High-Level Actor Network:
-┌───────────────────��─────────────────┐
+┌─────────────────────────────────────┐
 │ Input Layer: state_dim              │
 │   - System utilization metrics      │
 │   - Aggregated workload statistics  │
@@ -115,7 +115,7 @@ High-Level Critic Network:
 │ Output Layer: 1 unit                │
 │   - Activation: Linear              │
 │   - Value estimate                  │
-└───────────────────���─────────────────┘
+└─────────────────────────────────────┘
 ```
 
 ### Low-Level Policy Network
